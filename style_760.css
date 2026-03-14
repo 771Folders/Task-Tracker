@@ -1,0 +1,40 @@
+header {
+  position: fixed;
+  padding: 20px;
+  height: 100vh;
+  width: 7vw;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+header nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-60%);
+    flex-direction: column;
+}
+
+header nav p {
+    color: transparent;
+}
+
+footer {
+  z-index: 1;
+}
+
+main {
+    margin-left: 12.5vw;
+}
+
+.instructions-section {
+    width: auto;
+    margin: 15px 13vw 0;
+    margin-right: 47vw;
+}
+
+.header-title {
+    margin-top: 5vh;
+    width: 5vw;
+    flex-direction: column;
+    text-align: center;
+}

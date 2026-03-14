@@ -1,0 +1,63 @@
+﻿<h1>Create Task</h1>
+
+<form action="submit" class="create-task-form">
+
+    <div class="task-info">
+        <input type="text" placeholder="Title" class="form-title">
+        <textarea placeholder="Description" class="form-description"></textarea>
+    </div>
+
+    <div class="due-date">
+        <fieldset>
+            <legend>Due Date</legend>
+            <input type="date">
+            <input type="time">
+        </fieldset>
+    </div>
+
+    <div class="status-priority">
+        <div class="status-buttons">
+            <fieldset>
+                <legend>Status</legend>
+
+                <label class="status-button">
+                    <input type="radio" name="status-button" value="notStarted" class="status-button">
+                    Not Started
+                </label>
+                <label class="status-button">
+                    <input type="radio" name="status-button" value="inProgress" class="status-button">
+                    In Progress
+                </label>
+                <label class="status-button">
+                    <input type="radio" name="status-button" value="finished" class="status-button">
+                    Finished
+                </label>
+            </fieldset>
+        </div>
+
+        <div class="priority-buttons">
+            <fieldset>
+                <legend>Priority</legend>
+
+                <label class="priority-button">
+                    <input type="radio" name="priority-button" value="Low" class="priority-button">
+                    Low
+                </label>
+                <label class="priority-button">
+                    <input type="radio" name="priority-button" value="Medium" class="priority-button">
+                    Medium
+                </label>
+                <label class="priority-button">
+                    <input type="radio" name="priority-button" value="High" class="priority-button">
+                    High
+                </label>
+            </fieldset>
+        </div>
+    </div>
+
+    <div class="form-buttons">
+        <button type="reset">Cancel</button>
+        <button type="submit">Create</button>
+    </div>
+
+</form>
